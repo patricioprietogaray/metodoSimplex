@@ -1,0 +1,83 @@
+programacion lineal
+
+PROGRAMACION en matemáticas es el conjunto de tareas,
+metodos o tecnicas para resolver un problema.
+Los problemas pueden ser de produccion, económicos, 
+rendimiento, etc.
+
+LINEAL se refiere a la funcion lineal con 
+variables de grado 1 (matemáticas)
+
+ej de funcion: F(x,y) = 5x-3y+2
+
+OPTIMIZACION: se busca resolver la tarea con un resultado
+optimo que puede ser de maximizar o minimizar.
+Maximizar es buscar el resultado más alto de la 
+funcion lineal.
+Minimizar es buscar el resultado más bajo de dicha
+funcion.
+
+ej: tengo una empresa que vende dos productos y quiero
+saber cuanta ganancia puedo sacar al finalizar el 
+mes vendiendo todo lo producido. Estoy MAXIMIZANDO.
+
+ej: tengo una empresa que vende dos productos y quiero
+saber cuantos productos tengo que vender para llegar
+a tener ganacias a favor. Estoy MINIMIZANDO.
+
+vendo dos productos pantalones y camisetas, esas son 
+las variables del problema
+numero de pantalones -> x
+numero de remeras -> y
+de acá obtengo mi funcion lineal
+cada producto tiene un precio de venta y tambien
+debe estar en la funcion lineal
+
+A fin de mes obtengo mis ganancias segun lo vendido
+
+Ahora para maximizar o minimizar en la empresa tendré
+ciertas condiciones, a eso se lo llama RESTRICCIONES.
+
+Las restricciones son inecuaciones lineales (hablando
+matemáticamente).
+
+ej: las restricciones puede ser:
+- cantidad de tela que me de el proveedor
+- cantidad de trabajadores que dispone la organización
+- cantidad de maquinaria que dispone la empresa
+
+DEFINICION DE LA PROGRAMACION LINEAL:
+Es un método para optimizar (maximizar o minimizar)
+una función objetivo, sujeta a restricciones.
+
+FUNCION OBJETIVO es una funcion lineal, a la que se va a 
+optimizar (F(x,y)=ax + bx + c); donde a, b y c son 
+constantes, son numeros reales; X y Y son las variables
+de grado uno (en este caso pantalones y remeras).
+RESTRICCIONES son inecuaciones lineales, su numero
+depende del problema a resolver. (inecuaciones utiliza
+utiliza signos de desigualdad: <, <=, >, >=)
+ej: x >= 0; 4x-5y < 50.
+
+REGION FACTIBLE es la region formada (en un grafico
+cartesiano) por el conjunto de puntos (x,y) en la cual
+son las posibles soluciones. Estos puntos son vertices 
+en matemática.
+En la region formada se formará un poligono de 4 
+vertices. Cualquiera de los vértices pueden ser 
+posibles soluciones, se deberá allar la solucion 
+maxima o minima segun el problema.
+
+SOLUCION OPTIMA: Es el vertice (x,y) de la region
+factible que optimiza la funcion objetivo.
+Siempre que haya una única solución.
+Si se forma un polígono es la region acotada.
+Si no se forma un polígono es una región no acotada.
+Solución única es un solo vertice que maximiza o 
+minimiza.
+Solucion múltiple es una o varias soluciones que 
+maximiza o minimiza.
+Solución no acotada donde la region no esta 
+limitada.
+Solucion no factible donde el área de las funciones 
+no se tocan

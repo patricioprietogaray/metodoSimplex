@@ -1,0 +1,196 @@
+Maximizar la función objetivo F(x,y) = 40x + 50y, 
+bajo las restricciones:
+
+r1)  x + 2y <= 60
+r2) 4x + 2y <= 120
+r3)  x >= 0
+r4)  y >= 0
+
+
+ se hallan los puntos de corte (tiene que 
+ tener 2 variables). 
+ Se reemplaza el signo a igual para poder
+ graficar.
+
+resolver r1
+
+ x+2y=60            x+2y=60
+ x=0                y=0 
+ se reemplaza y se despeja
+ 2y=60              x=60
+ y=60/2
+ y=30
+
+vertice A -> (0,30)     vertice B -> (60,0)
+
+resolver r2
+4x+2y=120           4x+2y=120
+x=0                 y=0
+ reemplazo y despejo
+2y=120              4x=120
+y=120/2             x=120/4
+y=60                x=30
+
+vertice C -> (0,60)     vertice D -> (30,0)
+
+Si X e Y son mayor o igual a cero la zona factible
+estará en las coordenadas positivas.
+entonces se agrega el vertice E (0,0)
+
+como no voy a graficar las funciones debo saber de 
+manera analitica sus pendientes.
+vertice A y B
+
+
+F(A,B)
+Para determinar la pendiente m 
+    delta y    y2 - y1
+m = ------- = ---------
+    delta x    x2 - x1
+
+
+aplicamos y queda que vertice A (0;30) y B (60;0)
+punto A (x1,y1) = (0,30)
+punto B (x2,y2) = (60,0)
+                        y2 - y1      0 - 30     - 1
+hallar la pendiente m = --------- = --------- =  ---  
+                        x2 - x1      60 - 0       2 
+
+m=-0.5
+
+sabemos que le punto de origen es 60
+hallarlo analiticamente
+y = mx + b 
+
+usando el punto A (0,30) -> x = 0; y = 30; m=-0.5
+30 = -0.5*0 + b 
+30 = b 
+
+usando el punto B (60,0) -> x=60; y=0; m=-0.5
+0 = -0.5*60 + b 
+0 = -30 + b 
+30 = b ---> b= 30 
+
+se halla la ordenada al origen sobre el vértice
+que se encuentra sobre la recta x 
+
+la función que pasa por los vertices A;B 
+es  F(A,B) = -0.5*60 + 30
+    f(a,b) = -0.5x+30
+    
+
+
+F(C,D)
+Para determinar la pendiente m 
+    delta y    y2 - y1
+m = ------- = ---------
+    delta x    x2 - x1
+
+
+aplicamos y queda que vertice C (0;60) y D (30;0)
+punto C (x1,y1) = (0,60)
+punto D (x2,y2) = (30,0)
+                        y2 - y1      0 - 60     
+hallar la pendiente m = --------- = --------- =  -2  
+                        x2 - x1      30 - 0        
+
+m=-2
+
+sabemos que le punto de origen es 60
+hallarlo analiticamente
+y = mx + b 
+
+vertice D está sobre la recta x  
+usando el punto D (30,0) -> x = 30; y = 0; m=-2
+0 = -2*30 + b 
+0 = -60 + b
+b=60 
+
+se halla la ordenada al origen sobre el vértice
+que se encuentra sobre la recta x 
+
+la función que pasa por los vertices C;D 
+es  F(C,D) = -0.5*x + 15
+    f(c,d) = -2x+60
+
+Encontrar la interseccion de dos rectas
+igualarlas 
+f(a,b) = -0.5x+30
+f(c,d) = -2x+60
+
+f(a,b) = f(c,d)
+-0.5x+30 = -2x+60
+-0.5x+2x = 60-30
+1.5x = 30
+x=30/1.5
+x=20 en f(a,b)
+
+
+
+f(a,b): sustituir en la funcion x para hallar Y
+y=-0.5*20+30 
+y=-10+30
+y=20 en f(a,b)
+
+f(c,d): sustituir en la funcion x para hallar y 
+y=-2x+60
+y=-2*20+60
+y=-40+60
+y=20 en f(c,d)
+
+construimos un nuevo vertice F (20,20)
+
+
+para saber si la factibilidad es positiva
+debemos calcular las restricciones con x=0 e y=0
+r1)  x + 2y <= 60
+r2) 4x + 2y <= 120
+r3)  x >= 0
+r4)  y >= 0
+
+r1->    0 + 2*0 <= 60
+        0 + 0 <= 60
+        0 <= 60  verdadero
+        se pinta la funcion r1 toda la zona hacia 0,0
+
+r2 ->   4*0 + 2*0 <= 120
+        0 + 0 <= 120
+        0 <= 120    verdadero
+        se pinta la funcion r2 toda la zona hacia 0,0
+        si no es verdad se pinta para el otro lado
+
+se pinta la interseccion, hay 6 vertices (A,B,C,D,E,F)
+E,A,F,D 
+
+con todos los vertices definidos 
+aplicar la funcion objetivo
+para Maximizar la función objetivo F(x,y) = 40x + 50y
+
+Vertice E= 0,0
+Vertice A= 0,30
+Vertice F= 20,20
+Vertice D= 30,0
+
+FO() = 40x + 50y
+FO(Vertice E) = 40*0+50*0 -> 0
+FO(Vertice A) = 40*0+50*30 -> 1500
+FO(Vertice F) = 40*20 + 50*20 -> 800 + 1000 -> 1800
+FO(Vertice D) = 40*30 + 50*0 -> 1200
+
+Queda que la funcion objetivo será el vertice 
+F (20,20) da un total de 1800 el cual es la 
+mayor respuesta con 1800.
+De esta manera se necesita producir un máximo de 
+20 pantalones y 20 remeras.
+
+https://www.youtube.com/watch?v=0SSkMnP-3IQ&t=3s
+
+
+
+
+
+ 
+
+
+
+
