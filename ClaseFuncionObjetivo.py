@@ -16,22 +16,23 @@ class FuncionObjetivo:
     
     def __init__(self, cadena_funcion: str):
         # La función objetivo es una función lineal 
-        # Creamos una instancia de BinomioParaAnalizar para extraer A y B.
+        # Creamos una instancia de BinomioParaAnalizar para extraer X e Y.
         # Esto simplifica el análisis de la cadena (ej: '40x + 50y').
         
         try:
-            # analizao el binomio
+            # Analiza el binomio de la función objetivo (ej: '40x + 50y')
             analizador = BinomioParaAnalizar(cadena_funcion)
             
             # asigno coeficientes
             self.__X = analizador.get_coeficiente_x()
             self.__Y = analizador.get_coeficiente_y()
-            self.__Z = 0  #Término constante
+            # Término constante (C) se establece en 0
+            self.__Z = 0
             
             print(f"Función Objetivo creada: F(x,y) = {self.__X}x + {self.__Y}y + {self.__Z}")
             
         except ValueError as e:
-            # lanza una excepcion si el formato es incorrecto
+            # lanza una excepcion si el formato de la cadena es incorrecto
             raise ValueError(f"Error al analizar la funcion objetivo: {e}.")
         
     def evaluar(self, x: float, y: float) -> float:
